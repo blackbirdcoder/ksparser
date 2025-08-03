@@ -17,7 +17,9 @@ class Spreadsheet {
         });
 
         wb.xlsx.writeFile(fileName).then(() => {
-            console.log(`${fileName} file with data is ready`);
+            console.log(
+                `[x] ${fileName} file with data is ready\n[x] Data parsing completed!\n`
+            );
         });
     }
 }

@@ -1,5 +1,4 @@
 const fs = require('fs');
-const { resolve } = require('path');
 
 class File {
     static write(fileName, dataJson) {
@@ -17,6 +16,7 @@ class File {
             });
         });
     }
+
     static read(fileName) {
         return new Promise((resolve) => {
             fs.readFile(fileName, 'utf8', (err, data) => {
